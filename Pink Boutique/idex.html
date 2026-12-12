@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Pink Boutique | Modest Fashion & Beauty</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                Pink <span>Boutique</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="team.html">Our Team</a></li>
+            </ul>
+
+            <button class="cart-button" onclick="showCart()">
+                <i class="fa-solid fa-bag-shopping"></i>
+                Cart <span id="cart-count">0</span>
+            </button>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-label">ELEGANCE IN EVERY DETAIL</span>
+
+            <h1>
+                Beauty, Modesty
+                <span>& Elegance</span>
+            </h1>
+
+            <p>
+                Discover our beautiful collection of modest fashion,
+                Islamic essentials, elegant bags and beauty products.
+            </p>
+
+            <a href="#products" class="main-btn">
+                Explore Collection
+                <i class="fa-solid fa-arrow-right"></i>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Categories -->
+    <section class="section-padding" id="categories">
+
+        <div class="section-title">
+            <span>DISCOVER OUR COLLECTION</span>
+            <h2>Shop By Category</h2>
+            <p>Everything you love in one place.</p>
+        </div>
+
+        <div class="category-container">
+
+            <a href="#products" class="category-card">
+                <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03"
+                     alt="Modest clothing product">
+                <h3>Modest Wear</h3>
+                <span>Explore Collection</span>
+            </a>
+
+            <a href="#products" class="category-card">
+                <img src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae"
+                     alt="Holy Quran">
+                <h3>Holy Quran</h3>
+                <span>Explore Collection</span>
+            </a>
+
+            <a href="#products" class="category-card">
+                <img src="https://images.unsplash.com/photo-1585036156171-384164a8c675"
+                     alt="Islamic books and prayer essentials">
+                <h3>Prayer Essentials</h3>
+                <span>Explore Collection</span>
+            </a>
+
+            <a href="#products" class="category-card">
+                <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3"
+                     alt="Elegant women's handbag">
+                <h3>Bags</h3>
+                <span>Explore Collection</span>
+            </a>
+
+            <a href="#products" class="category-card">
+                <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9"
+                     alt="Beauty and makeup products">
+                <h3>Makeup</h3>
+                <span>Explore Collection</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Products -->
+    <section class="products-section section-padding" id="products">
+
+        <div class="section-title">
+            <span>OUR SPECIAL SELECTION</span>
+            <h2>Featured Products</h2>
+            <p>Choose your favorite pieces.</p>
+        </div>
+
+        <div class="product-tools">
+
+            <input type="text" id="search-input"
+                   placeholder="Search for a product...">
+
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+                <option value="modest">Modest Wear</option>
+                <option value="quran">Holy Quran</option>
+                <option value="prayer">Prayer Essentials</option>
+                <option value="bags">Bags</option>
+                <option value="makeup">Makeup</option>
+            </select>
+
+        </div>
+
+
+        <div class="product-container" id="product-container">
+
+            <!-- Product 1 -->
+            <div class="product-card" data-category="modest">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585487000160-6ebcfceb0d03"
+                         alt="Modest abaya product">
+                    <span class="product-tag">Elegant</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Elegant Modest Abaya</h3>
+                    <p class="price">$45</p>
+                    <button onclick="addToCart('Elegant Modest Abaya',45)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 2 -->
+            <div class="product-card" data-category="modest">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8"
+                         alt="Elegant modest clothing">
+                    <span class="product-tag">New</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Classic Modest Dress</h3>
+                    <p class="price">$55</p>
+                    <button onclick="addToCart('Classic Modest Dress',55)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 3 -->
+            <div class="product-card" data-category="quran">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae"
+                         alt="Holy Quran">
+                    <span class="product-tag">Special</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Holy Quran</h3>
+                    <p class="price">$30</p>
+                    <button onclick="addToCart('Holy Quran',30)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 4 -->
+            <div class="product-card" data-category="quran">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1585036156171-384164a8c675"
+                         alt="Islamic book collection">
+                    <span class="product-tag">Popular</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Islamic Book Collection</h3>
+                    <p class="price">$25</p>
+                    <button onclick="addToCart('Islamic Book Collection',25)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 5 -->
+            <div class="product-card" data-category="prayer">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1609599006353-e629aaabfeae"
+                         alt="Islamic prayer essentials">
+                    <span class="product-tag">Beautiful</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Prayer Gift Set</h3>
+                    <p class="price">$35</p>
+                    <button onclick="addToCart('Prayer Gift Set',35)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 6 -->
+            <div class="product-card" data-category="bags">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3"
+                         alt="Elegant handbag">
+                    <span class="product-tag">Best Seller</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Luxury Handbag</h3>
+                    <p class="price">$60</p>
+                    <button onclick="addToCart('Luxury Handbag',60)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 7 -->
+            <div class="product-card" data-category="bags">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1590874103328-eac38a683ce7"
+                         alt="Women's fashion bag">
+                    <span class="product-tag">New</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Elegant Ladies Bag</h3>
+                    <p class="price">$50</p>
+                    <button onclick="addToCart('Elegant Ladies Bag',50)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+
+            </div>
+
+
+            <!-- Product 8 -->
+            <div class="product-card" data-category="makeup">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9"
+                         alt="Makeup products">
+                    <span class="product-tag">Beauty</span>
+                </div>
+
+                <div class="product-info">
+                    <h3>Beauty Makeup Set</h3>
+                    <p class="price">$35</p>
+                    <button onclick="addToCart('Beauty Makeup Set',35)">
+                        <i class="fa-solid fa-cart-plus"></i> Add To Cart
+                    </button>
+                </div>
+
+            </div>
+
+        </div>
+
+        <p id="no-products" hidden>No products found.</p>
+
+    </section>
+
+
+    <!-- About -->
+    <section class="about-section section-padding" id="about">
+
+        <div class="about-content">
+
+            <span>OUR STORY</span>
+
+            <h2>Welcome To Pink Boutique</h2>
+
+            <p>
+                Pink Boutique brings together modest fashion,
+                Islamic essentials, elegant bags and beauty products.
+                Our goal is to make shopping easy, beautiful and special.
+            </p>
+
+            <a href="#categories" class="main-btn">
+                Discover More
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <h2>Pink Boutique</h2>
+
+        <p>Modesty, Beauty & Elegance.</p>
+
+        <div class="social-links">
+
+            <a href="https://www.facebook.com"
+               target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-facebook"></i>
+            </a>
+
+            <a href="https://www.instagram.com"
+               target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-instagram"></i>
+            </a>
+
+        </div>
+
+        <p>© 2026 Pink Boutique. All Rights Reserved.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
